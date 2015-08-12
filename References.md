@@ -5,3 +5,5 @@ http://www.bibtex.org/
 https://en.wikipedia.org/wiki/BibTeX
 
 http://www.cs.arizona.edu/~collberg/Teaching/07.231/BibTeX/bibtex.html
+
+http://ftp.sun.ac.za/ftp/CTAN/biblio/bibtex/base/btxdoc.pdf
