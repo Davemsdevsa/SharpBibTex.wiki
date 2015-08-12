@@ -1,0 +1,7 @@
+This page has a list of all the references used to create this library and plugin
+
+http://www.bibtex.org/
+
+https://en.wikipedia.org/wiki/BibTeX
+
+http://www.cs.arizona.edu/~collberg/Teaching/07.231/BibTeX/bibtex.html
